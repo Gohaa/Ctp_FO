@@ -1,0 +1,6 @@
+# 核心依赖
+pandas>=1.5.0
+numpy>=1.21.0
+
+# 回测模块
+backtesting>=0.3.0

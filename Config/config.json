@@ -1,0 +1,59 @@
+{
+  "account": {
+    "investor_id": "",
+    "password": "",
+    "server_name": "7x24",
+    "servers": [
+      "first",
+      "second",
+      "third",
+      "7x24"
+    ]
+  },
+  "first": {
+    "trade_front": "182.254.243.31:30001",
+    "market_front": "182.254.243.31:30011",
+    "broker": "9999",
+    "contract": "rb2605",
+    "appid": "simnow_client_test",
+    "auth_code": "0000000000000000"
+  },
+  "second": {
+    "trade_front": "182.254.243.31:30002",
+    "market_front": "182.254.243.31:30012",
+    "broker": "9999",
+    "contract": "rb2605",
+    "appid": "simnow_client_test",
+    "auth_code": "0000000000000000"
+  },
+  "third": {
+    "trade_front": "182.254.243.31:30003",
+    "market_front": "182.254.243.31:30013",
+    "broker": "9999",
+    "contract": "rb2605",
+    "appid": "simnow_client_test",
+    "auth_code": "0000000000000000"
+  },
+  "7x24": {
+    "trade_front": "182.254.243.31:40001",
+    "market_front": "182.254.243.31:40011",
+    "broker": "9999",
+    "contract": "rb2605",
+    "appid": "simnow_client_test",
+    "auth_code": "0000000000000000"
+  },
+  "data": {
+    "data_source": "data/bar_csv/",
+    "replay_speed": 1.0,
+    "start_date": "2025-01-01",
+    "end_date": "2025-01-31"
+  },
+  "backtest": {
+    "initial_capital": 1000000.0,
+    "commission_rate": 0.0003,
+    "slippage": 0.0,
+    "max_position": 10,
+    "max_drawdown_limit": 0.1,
+    "stop_loss_rate": 0.05
+  }
+}
